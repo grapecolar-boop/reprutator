@@ -1,0 +1,7 @@
+venv
+.env
+*.session
+*.key
+*.db
+build/
+auth_session.py

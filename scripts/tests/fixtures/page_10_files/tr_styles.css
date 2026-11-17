@@ -1,0 +1,82 @@
+/*Картинка справа*/
+.img_right{margin: 5px 0px 10px 20px;float:right;}
+/*Картинка слева с обтеканием*/
+.img_left{margin: 5px 20px 10px 0;float:left}
+/*Картинка без обтекания*/
+.img_no{margin:10px 0px;float:none!important;display: inline-block}
+/*Вывод картинки без границ*/
+.img_no_border{border:0px !important;padding:0px!important;display: block}
+/*Картинка на всю ширину*/
+.img_wide{margin:10px 0px;float:none!important;max-width: 100%;display: block}
+
+
+/*Ссылки с прикреплением (в редакторе надо создать только один стиль с классом a_attached. При наличие прикрепленного файла его тип определится автоматически и подставится соответствующая иконка. Если прикоепления нет или его тип не попадает под описанные, то ссылка будет обычной. При необходимости можно добавить другие иконки для других типов фалов или что-то заменить в данном наборе. Делается это путем добавления картинок размера 19*25 и внесения соответствующих изменений в данный стилевой файл. В редакторе никаких изменений не будет)*/
+/*a[href$="doc"], a[href$="docx"], a[href$="rtf"], a[href$="zip"], a[href$="rar"], a[href$="pdf"], a[href$="jpg"], a[href$="jpeg"], a[href$="pjpeg"], a[href$="gif"], a[href$="png"], a[href$="xls"], a[href$="xlsx"], a[href$="txt"], a[href$="ppt"], a[href$="mp3"], a[href$="aac"], a[href$="flac"], a[href$="mp4"], a[href$="avi"], a[href$="mov"], a[href$="wmv"], .a_attached{padding-left:41px; display:inline-block;background-position:left top;background-repeat:no-repeat;min-height:30px;padding-top:3px; background-image:url("/desimages/file.png");}*/
+.a_attached[href$="doc"], .a_attached[href$="docx"], .a_attached[href$="rtf"], .a_attached[href$="zip"], .a_attached[href$="rar"], .a_attached[href$="pdf"], .a_attached[href$="jpg"], .a_attached[href$="jpeg"], .a_attached[href$="pjpeg"], .a_attached[href$="gif"], .a_attached[href$="png"], .a_attached[href$="xls"], .a_attached[href$="xlsx"], .a_attached[href$="txt"], .a_attached[href$="ppt"], .a_attached[href$="mp3"], .a_attached[href$="aac"], .a_attached[href$="flac"], .a_attached[href$="mp4"], .a_attached[href$="avi"], .a_attached[href$="mov"], .a_attached[href$="wmv"], .a_attached{padding-left:41px; display:inline-block;background-position:left top;background-repeat:no-repeat;min-height:30px;padding-top:3px; background-image:url("/desimages/file.png");}
+
+
+/* Выделенный абзац*/
+.selected, blockquote{border-left:5px solid var(--decoration-color);padding: 20px;background-color: var(--background-decoration-color);margin: 10px 0px 20px;color: var(--main-text-color);font-weight: 500}
+
+/*Широкая таблица*/
+.table_big{font-size: 14px;font-size: 0.875rem}
+.table_big td, .table_big th{padding: 5px 8px}
+
+/*Очень широкая таблица*/
+.table_very_big{font-size: 12px;font-size: 0.875rem}
+.table_very_big td, .table_very_big th{padding: 5px 3px}
+
+/*Картинки в строку*/
+.img_line_center, .img_line_top, .img_line_baseline{display:-weblit-flex;display: flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-justify-content:center;justify-content:center;}
+.img_line_center{-webkit-align-items:center;align-items:center}
+.img_line_top{-webkit-align-items:flex-start;align-items:flex-start}
+.img_line_baseline{-webkit-align-items:baseline;align-items:baseline}
+.img_line_center img, .img_line_top img, .img_line_baseline img{margin: 10px}
+
+/* Общий контейнер инфоблока */
+.infoblock {
+    border: .3rem solid #d1d5db;
+    border-radius: .2rem;
+    padding: 1.5rem;
+    margin: 2.4rem 0;
+    clear: both;
+}
+
+@media (max-width: 900px) {
+    .infoblock {
+        border: 0.2rem solid #d1d5db;
+        margin: 1.8rem 0;
+        padding: 1.2rem;
+        border-radius: .2rem;
+    }
+}
+
+.infoblock .infoblock_title {
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 900px) {
+    .infoblock .infoblock_title {
+        margin-bottom: 1.5rem;
+    }
+}
+
+.infoblock .infoblock_lead {
+    color: #696f77;
+    margin: -1rem 0 2rem;
+}
+
+@media (max-width: 900px) {
+    .infoblock .infoblock_lead {
+        margin: -0.8rem 0 1.2rem;
+    }
+}
+
+.infoblock .infoblock_text p {
+    margin: 0;
+}
+
+.infoblock p {
+    margin: 0;
+}
